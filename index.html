@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my proect2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="shoper">
+            <div class="img-shoper">
+                <img src="./img/Shopper.png" alt="">
+            </div>
+            <div class="op">
+                <div class="ib">
+                    <input type="text" placeholder="Search items">
+                    <button><img src="./img/Group 1.png" alt=""></button>
+                </div>
+                <div class="korzina">
+                    <button><img src="./img/Shopping-bag.png" alt="">
+                        <p>0 items added</p>
+                    </button>
+                </div>
+                <div class="profil">
+                    <button><img src="./img/Profile 1.png" alt="">
+                        <p>Sign in or Sign up</p>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- === Login / Sign Up Popup === -->
+    <div class="auth-popup" id="authPopup">
+        <div class="auth-content">
+            <span class="close-auth">&times;</span>
+
+            <div class="forms">
+                <!-- Login form -->
+                <form id="loginForm">
+                    <h2>Sing in</h2>
+                    <input type="text" id="loginUsername" placeholder="Username" required>
+                    <input type="password" id="loginPassword" placeholder="Password" required>
+                    <button type="submit">Sing in</button>
+                    <p>Don't have an account? <a href="#" id="goSignup">Sing up</a></p>
+                </form>
+
+                <!-- Signup form -->
+                <form id="signupForm" style="display:none;">
+                    <h2>Sing up</h2>
+                    <input type="text" id="signupUsername" placeholder="Username" required>
+                    <input type="password" id="signupPassword" placeholder="Password" required>
+                    <button type="submit">Sing up</button>
+                    <p>Already have an account? <a href="#" id="goLogin">Sin in</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="cart-popup" id="cartPopup">
+        <div class="cart-content">
+            <span class="close-cart">&times;</span>
+            <h2>Your Cart</h2>
+            <div class="cart-items"></div>
+            <div class="cart-total">
+                <p>Total: $<span id="cartTotal">0</span></p>
+                <button id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+
+    <header class="header2">
+        <div class="menu">
+            <ul>
+                <li>Funvtion</li>
+                <li>Product</li>
+                <li>Blog</li>
+                <li>About use</li>
+            </ul>
+        </div>
+    </header>
+
+
+    <div class="dvdiv">
+        <section>
+            <div class="div1">
+                <h1>Discover Our <br>
+                    Latest Products</h1> <br>
+                <p>Lorem ipsum is a placeholder text commonly used <br>
+                    to demonstrate the visual form of a product</p> <br>
+                <button>Buy Now</button>
+                <div class="fotos">
+                    <img src="./img/Ellipse 11.png" class="fotol1" alt=""><img src="./img/Ellipse 9.png" class="fotol3"
+                        alt=""><img src="./img/Ellipse 7.png" class="fotol2" alt=""><img src="./img/Ellipse 13.png"
+                        class="fotol4" alt="">
+                    <h3>15k Well <br>
+                        Reviews</h3>
+                </div>
+            </div>
+            <div class="div2">
+                <img src="./img/Rectangle 13.png" class="fotoo1" alt="">
+                <img src="./img/image 6.png" class="fotoo2" alt="">
+                <img src="./img/Star 2.png" class="fotoo3" alt="">
+                <img src="./img/Star 2.png" class="fotoo4" alt="">
+                <img src="./img/Mask group.png" class="fotoo5" alt="">
+                <h1>$50</h1>
+                <p>Play Video</p>
+                <div class="circle-title">
+                    <svg viewBox="0 0 300 150" class="text-arc">
+                        <path id="curve" d="M 50,150 A 100,100 0 0,1 250,150" />
+                        <text width="500">
+                            <textPath xlink:href="#curve" startOffset="50%" text-anchor="middle">
+                                Red Beats M19c2zm/a
+                            </textPath>
+                        </text>
+                    </svg>
+                </div>
+
+
+
+            </div>
+        </section>
+        >
+
+        <section class="section2">
+            <div class="airpods">
+                <img src="./img/a.png" class="aimg" alt="">
+                <div class="airpods3th">
+                    <img src="./img/airpod1.png" alt="">
+                    <img src="./img/airpod2.png" alt="">
+                    <img src="./img/airpod3.png" alt="">
+                    <p>Price: <span>$45.99</span></p>
+                </div>
+            </div>
+            <div class="airpodtext">
+                <h2>Our Featured Products</h2>
+                <p>Lorem ipsum is a placeholder text commonly <br>
+                    used to demonstrate the visual form of a <br>
+                    product</p>
+                <button class="btmn1">Add to cart</button>
+                <button class="btmn2">View more</button>
+            </div>
+        </section>
+    </div>
+    <section class="beckend1">
+        <div>
+            <h2>Top Sellers</h2>
+            <div class="btns1">
+                <button>Top Picks</button>
+                <button>Watches</button>
+            </div>
+
+            <div class="product-list"></div>
+    </section>
+
+    <section class="beckend2">
+        <div>
+            <h2>Trending Earphones</h2>
+            <div class="btns2">
+                <button>Earbuds</button>
+                <button>Wireless</button>
+                <button>Wired</button>
+            </div>
+        </div>
+
+        <!-- <div class="slider-container"> -->
+        <!-- <button class="slide-arrow left">‹</button> -->
+        <div class="product-track product-list2"></div>
+        <!-- <button class="slide-arrow right">›</button> -->
+        </div>
+    </section>
+
+    <section class="otstup">
+        <h2>New Launches</h2>
+    </section>
+    <section class="beckend3">
+        <div class="slid3">
+            <button class="slid3btn1">
+                < </button>
+                    <div class="earbuds3">
+                    </div>
+                    <button class="slid3btn2"> > </button>
+        </div>
+        <div class="earbudtext2">
+            <h2>Airdrop 500 Anc</h2>
+            <p class="p33">Lorem ipsum is a placeholder text commonly used to <br>
+                demonstrate the visual form of a product ... Read More</p>
+            <p class="p3">Price: <span>$45.99</span></p>
+            <div class="butbut">
+                <button class="but1"></button>
+                <button class="but2"></button>
+                <button class="but3"></button>
+            </div>
+            <button class="btn13">Add to cart</button>
+            <button class="btn23">Explore More</button>
+        </div>
+    </section>
+
+    <div class="chonotstup">
+        <div class="otstup2">
+            <h3>Ready to get started?</h3>
+            <button>Get started</button>
+        </div>
+    </div>
+
+
+    <footer class="footer1">
+        <div class="infooter11">
+            <h3>Subscribe to our <br>
+                Website</h3>
+            <input type="" placeholder="Email address">
+            <button>></button>
+        </div>
+        <div class="service">
+            <span>Services</span>
+            <p>Email Marketing</p>
+            <p>Campaigns</p>
+            <p>Branding</p>
+            <p>Offline</p>
+        </div>
+        <div class="about">
+            <span>About</span>
+            <p>Our Story</p>
+            <p>Benefits</p>
+            <p>Team</p>
+            <p>Careers</p>
+        </div>
+        <div class="help">
+            <span>Help</span>
+            <p>FAQs</p>
+            <p>Contact Us</p>
+        </div>
+    </footer>
+
+
+    <footer class="footer2">
+        <div class="footer2text">
+          <div class="ff2">
+              <p>Terms & Conditions</p>
+              <div class="ff2p">
+            <p>Privacy Policy</p>
+            </div>
+          </div>
+            <div class="footer2img">
+                <img class="f2f1" src="./img/Path.png" alt="">
+                <img class="f2f2" src="./img/003-twitter.png" alt="">
+                <a href="https://www.instagram.com/alo_alo.kz/?hl=en"><img class="f2f3" src="./img/004-instagram.png" alt=""></a>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+    <script src="container1.js"></script>
+    <script src="main1.js"></script>
+
+    <script src="main0,5.js"></script>
+    <script src="main2.js"></script>
+    <script src="main3.js"></script>
+</body>
+
+</html>
